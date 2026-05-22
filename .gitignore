@@ -1,0 +1,25 @@
+# Unreal Engine generated folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vsconfig
+.idea/
+.vscode/
+
+# Compiled / IDE files
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Visual Studio solution files (regenerated from .uproject)
+*.sln
+*.slnx
